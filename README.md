@@ -1,5 +1,8 @@
 # vGPU OS v1.0.0 | Hackintosh | Gigabyte B650 Aorus Elite AX ICE, AMD Ryzen 9 9950X3D [16c/32t], NVIDIA GeForce RTX 5070 and WiFi Intel with AirDrop | macOS Tahoe 26.7.5
 
+<img width="4379" height="1334" alt="Portfolio - v2" src="https://github.com/user-attachments/assets/5acd820b-12ec-447f-9939-ef4c20679fa4" />
+<img width="4379" height="1334" alt="Portfolio - v1" src="https://github.com/user-attachments/assets/b84505ca-f16c-4e90-a687-377b395266c4" />
+
 # Basic Information
 
 **macOS**: macOS Tahoe (26.7.5)
